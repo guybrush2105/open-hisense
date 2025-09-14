@@ -14,11 +14,13 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package com.example.openhisense.core.remotes;
+package com.openhisense.tests.core;
 
 import static org.junit.Assert.assertEquals;
 
 import androidx.databinding.Observable;
+
+import com.openhisense.core.remote.RemoteModel;
 
 import org.junit.Test;
 
